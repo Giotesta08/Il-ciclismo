@@ -1,24 +1,26 @@
-# Il Ciclismo
+# Il ciclismo
 
 ## Breve descrizione
-**Il Ciclismo** è una piattaforma web all-in-one progettata per centralizzare tutti i servizi legati al mondo della bicicletta: dalla manutenzione meccanica agli acquisti, dalla pianificazione dei percorsi fino all'allenamento virtuale e alla gestione delle squadre.
+Il mondo dei ciclisti: un sito unico per avere tutte le funzioni utili a chi usa la bici o lavora in questo settore.
 
 ## Descrizione completa e contesto
-Attualmente, chi pratica ciclismo (a livello amatoriale o agonistico) e chi lavora nel settore è costretto a utilizzare numerose applicazioni e portali diversi: uno per tracciare i giri, uno per gli allenamenti indoor, un altro per cercare un meccanico o un negozio, e altri ancora per gestire squadre e sponsor. 
+Oggi chi va in bici o lavora nel ciclismo deve usare tante app e siti diversi per fare tutto (una per i giri, una per gli allenamenti, una per cercare un meccanico o un negozio, ecc.).
 
-**Obiettivo del progetto:** Velocizzare e compattare ogni meccanismo legato alla bici in un unico ambiente digitale (sviluppato con HTML, CSS e JavaScript), eliminando la frammentazione tra app diverse e semplificando l'esperienza d'uso per tutti gli attori del settore.
+L'obiettivo di questo progetto (sviluppato con HTML, CSS e JavaScript) è velocizzare e compattare tutto in un unico punto, così da non dover più usare tante app separate e rendere ogni operazione più semplice e veloce.
 
 ## Target
-Il progetto si rivolge a due categorie principali di utenti:
-* **Utenti / Praticanti:** Amatori, agonisti, ragazzi, genitori, nonni (utenti occasionali o familiari di supporto), allenatori, presidenti di società e palestre.
-* **Lavoratori / Professionisti del settore:** Meccanici, preparatori atletici, Direttori Sportivi (DS), rivenditori/negozianti e atleti.
+Il sito è pensato per due gruppi di persone:
+* **Utenti (chi usa la bici o segue chi la usa):** amatori, genitori, nonni, ragazzi, agonisti, presidenti di squadre, allenatori e palestre.
+* **Lavoratori (chi lavora nel mondo della bici):** meccanici, preparatori, Direttori Sportivi (DS), atleti, amatori, palestre e rivenditori.
 
 ## Competitor
-Il mercato attuale offre soluzioni affermate ma verticali (specializzate su un singolo aspetto), nessuna delle quali unisce i servizi digitali a quelli fisici sul territorio:
-* **Strava:** Social network per sportivi focalizzato sul tracciamento GPS, segmenti e condivisione delle attività, ma privo di servizi legati a officine o e-commerce.
-* **Garmin Connect / Bryton:** Piattaforme legate all'hardware (ciclocomputer) per l'analisi dei dati fisiologici e dei percorsi, molto tecniche ma chiuse al proprio ecosistema.
-* **TrainingPeaks (e TrainingPeaks Virtual):** Standard per la pianificazione scientifica degli allenamenti tra preparatore e atleta, ma complesso e costoso per l'amatore medio.
-* **Komoot:** Piattaforma per la pianificazione di itinerari e navigazione outdoor, priva però di funzioni di gestione squadra o manutenzione.
-* **Zwift / Tacx:** Piattaforme leader per l'allenamento virtuale indoor su rulli smart, focalizzate esclusivamente sulla simulazione.
-* **Whoop:** Sistema basato su dispositivi indossabili per il monitoraggio del recupero e dello sforzo fisico.
-* **Meccanici e Negozi fisici tradizionali:** Offrono assistenza diretta e vendita, ma spesso mancano di prenotazione digitale centralizzata e visibilità integrata.
+Ecco i principali siti, app e servizi già esistenti che si occupano solo di alcune parti del mondo della bici:
+* **Meccanici (fisici):** offrono riparazioni e assistenza diretta, ma non sono collegati a un'app unica per prenotare e gestire tutto.
+* **Strava:** app molto usata per registrare i giri in bici, confrontare i tempi sui segmenti e seguire gli altri ciclisti.
+* **Garmin Connect:** piattaforma collegata ai dispositivi Garmin per salvare i giri e controllare i dati degli allenamenti.
+* **Bryton:** app e sito collegati ai ciclocomputer Bryton per registrare i percorsi e vedere i dati delle uscite.
+* **TrainingPeaks (e TrainingPeaks Virtual):** piattaforma usata da preparatori e atleti per programmare e seguire gli allenamenti (anche virtuali).
+* **Komoot:** app usata per pianificare i giri e trovare nuovi percorsi da fare in bici.
+* **Zwift:** piattaforma per fare allenamenti virtuali al chiuso sui rulli.
+* **Tacx:** app e rulli per l'allenamento virtuale indoor.
+* **Whoop:** braccialetto e app per controllare lo sforzo fisico e il recupero degli atleti.
