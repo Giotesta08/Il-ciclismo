@@ -55,3 +55,133 @@ Nel panorama attuale esistono numerose piattaforme affermate, ma ciascuna si con
 | **Tacx** | È un ecosistema composto da rulli interattivi e software dedicato all'allenamento indoor, che permette di simulare salite reali e seguire piani di lavoro al chiuso. | È focalizzato unicamente sull'allenamento domestico con rulli compatibili, senza funzioni per la gestione quotidiana della bici. |
 | **Whoop** | È un dispositivo indossabile senza schermo abbinato a un'app che analizza costantemente lo sforzo fisico, la qualità del sonno e i tempi di recupero dell'atleta. | Monitora esclusivamente i parametri fisiologici del corpo, senza offrire mappe, percorsi, segmenti o servizi legati alla bicicletta. |
 | **Meccanici e negozi fisici** | Sono le officine e i punti vendita tradizionali sul territorio che si occupano di riparazioni, lavaggio bici e vendita di attrezzatura. | Spesso non dispongono di una vetrina digitale condivisa o di un sistema rapido per essere trovati su mappa e prenotati online. |
+## Diagramma dei Casi d'Uso (Use Case Diagram)
+
+```mermaid
+flowchart LR
+    %% ATTORI
+    Visitatore([👤 Visitatore])
+    Utente([👤 Utente Generico])
+    Ciclista([🚴 Ciclista: Amatori / Agonisti / Ragazzi])
+    Familiare([👨‍👩‍👦 Genitori / Nonni / Amici])
+    TeamMgr([🏆 Presidenti / DS / Allenatori])
+    Preparatore([📋 Preparatori / Atleti Esperti])
+    Meccanico([🔧 Meccanico])
+    Rivenditore([🏪 Rivenditore / Negozio])
+    Palestra([🏋️ Palestra])
+    Azienda([💼 Azienda / Sponsor])
+    Admin([🛡️ Amministratore])
+
+    %% EREDITARIETA' ATTORI
+    Ciclista --> Utente
+    Familiare --> Utente
+    TeamMgr --> Utente
+    Preparatore --> Utente
+    Meccanico --> Utente
+    Rivenditore --> Utente
+    Palestra --> Utente
+
+    subgraph Piattaforma ["Sistema Web: Il ciclismo"]
+        %% ACCESSO E PROFILO
+        UC01(F01: Visualizza Homepage)
+        UC02(F02: Registrazione con scelta ruolo)
+        UC03(F03: Login e Logout)
+        UC04(F04: Recupero password)
+        UC05(F05: Modifica profilo e bici)
+
+        %% MAPPA E SERVIZI FISICI
+        UC06(F06: Ricerca punti fisici su mappa)
+        UC07(F07: Filtra punti per zona/categoria)
+        UC08(F08: Gestisce scheda attività su mappa)
+        UC09(F09: Prenota intervento meccanico)
+        UC10(F10: Prenota pulizia/lavaggio bici)
+        UC11(F11: Gestisce calendario prenotazioni)
+        UC12(F12: Consulta catalogo negozio)
+        UC13(F13: Acquista o prenota ritiro)
+        UC14(F14: Gestisce vetrina prodotti e prezzi)
+
+        %% GIRI, SEGMENTI E SOCIAL
+        UC15(F15: Crea e salva percorsi su mappa)
+        UC16(F16: Condivide giri con amici/team)
+        UC17(F17: Registra/carica uscita in bici)
+        UC18(F18: Confronta tempi sui segmenti)
+        UC19(F19: Segue giri e tempi altrui)
+        UC20(F20: Imposta privacy posizione/giri)
+
+        %% ALLENAMENTI E VIRTUALE
+        UC21(F21: Crea/assegna schede allenamento)
+        UC22(F22: Visualizza e completa allenamenti)
+        UC23(F23: Vende piani con giri e segmenti)
+        UC24(F24: Acquista piani di allenamento)
+        UC25(F25: Gestisce/registra allenamenti virtuali)
+
+        %% SQUADRE, SPONSOR E ADMIN
+        UC26(F26: Gestisce rosa team e calendario gare)
+        UC27(F27: Pubblica annuncio ricerca sponsor)
+        UC28(F28: Invia proposta di sponsorizzazione)
+        UC29(F29: Inserisce recensioni)
+        UC30(F30: Consulta FAQ e guida)
+        UC31(F31: Modera profili, annunci e recensioni)
+        UC32(F32: Gestisce categorie e segmenti ufficiali)
+    end
+
+    %% COLLEGAMENTI VISITATORE E UTENTE
+    Visitatore --> UC01
+    Visitatore --> UC02
+    Visitatore --> UC06
+    Visitatore --> UC30
+
+    Utente --> UC03
+    Utente --> UC04
+    Utente --> UC05
+    Utente --> UC06
+    UC07 -.->|extend| UC06
+    Utente --> UC12
+    UC13 -.->|extend| UC12
+    Utente --> UC29
+    Utente --> UC30
+
+    %% COLLEGAMENTI CICLISTA E FAMILIARI
+    Ciclista --> UC09
+    Ciclista --> UC10
+    Ciclista --> UC15
+    UC16 -.->|extend| UC15
+    Ciclista --> UC17
+    UC18 -.->|include| UC17
+    Ciclista --> UC20
+    Ciclista --> UC22
+    Ciclista --> UC24
+    Ciclista --> UC25
+
+    Familiare --> UC09
+    Familiare --> UC10
+    Familiare --> UC19
+
+    %% COLLEGAMENTI LAVORATORI E TEAM
+    TeamMgr --> UC15
+    TeamMgr --> UC19
+    TeamMgr --> UC21
+    TeamMgr --> UC26
+    TeamMgr --> UC27
+
+    Preparatore --> UC21
+    Preparatore --> UC23
+
+    Meccanico --> UC08
+    Meccanico --> UC11
+
+    Rivenditore --> UC08
+    Rivenditore --> UC14
+    Rivenditore --> UC28
+
+    Palestra --> UC08
+    Palestra --> UC25
+    Palestra --> UC28
+
+    Azienda --> UC28
+
+    %% COLLEGAMENTI ADMIN
+    Admin --> UC03
+    Admin --> UC31
+    Admin --> UC32
+```
