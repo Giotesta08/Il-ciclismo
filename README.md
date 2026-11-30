@@ -185,3 +185,51 @@ flowchart LR
     Admin --> UC31
     Admin --> UC32
 ```
+
+---
+
+## User Stories
+
+Di seguito sono riportate le principali User Stories del sistema **Il ciclismo**, suddivise in base alle diverse tipologie di utenti e professionisti che utilizzano la piattaforma.
+
+### 1. Visitatori e Utenti Generici
+* **US01:** Come **visitatore**, voglio visualizzare la homepage e la presentazione dei servizi, in modo da capire rapidamente come funziona la piattaforma prima di iscrivermi.
+* **US02:** Come **visitatore**, voglio registrarmi scegliendo il mio ruolo (ciclista, familiare, meccanico, negozio, squadra o preparatore), in modo da accedere a una dashboard personalizzata per le mie esigenze.
+* **US03:** Come **utente registrato**, voglio effettuare il login e gestire i dati del mio profilo e delle mie biciclette, in modo da mantenere sempre aggiornate le mie informazioni.
+* **US04:** Come **utente registrato**, voglio poter recuperare la password in caso di smarrimento, in modo da non perdere l'accesso al mio account e ai miei dati.
+* **US05:** Come **utente**, voglio visualizzare su una mappa interattiva tutti i punti fisici (negozi, meccanici, palestre e sedi di squadre) filtrandoli per zona e categoria, in modo da trovare subito ciò che mi serve vicino a me.
+* **US06:** Come **utente**, voglio lasciare una recensione dopo aver utilizzato un meccanico, acquistato in un negozio o seguito un piano di allenamento, in modo da aiutare gli altri iscritti a scegliere i servizi migliori.
+
+### 2. Ciclisti (Amatori, Agonisti e Ragazzi)
+* **US07:** Come **ciclista**, voglio pianificare e salvare nuovi percorsi su mappa calcolando distanza e dislivello, in modo da preparare in anticipo le mie uscite.
+* **US08:** Come **ciclista**, voglio registrare o caricare i miei giri e confrontare i miei tempi sui segmenti con quelli degli altri utenti, in modo da misurare i miei miglioramenti e sfidare la community.
+* **US09:** Come **ciclista**, voglio prenotare online un intervento di manutenzione o riparazione presso un meccanico, in modo da evitare attese e telefonate.
+* **US10:** Come **ciclista**, voglio prenotare un servizio di pulizia e lavaggio completo della bici dopo un'uscita fangosa o impegnativa, in modo da mantenerla sempre in perfette condizioni.
+* **US11:** Come **ciclista**, voglio consultare i cataloghi dei negozi affiliati e acquistare o prenotare il ritiro di ricambi e abbigliamento, in modo da risparmiare tempo.
+* **US12:** Come **ciclista**, voglio seguire le schede di allenamento assegnate dal mio preparatore o acquistate sul marketplace, in modo da allenarmi con metodo.
+* **US13:** Come **ciclista**, voglio registrare anche gli allenamenti virtuali svolti sui rulli al chiuso, in modo da avere uno storico completo della mia preparazione.
+* **US14:** Come **ciclista**, voglio decidere chi può vedere la mia posizione e i dettagli dei miei giri, in modo da tutelare la mia privacy.
+
+### 3. Familiari (Genitori e Nonni)
+* **US15:** Come **genitore o nonno**, voglio seguire in modo semplice i giri e i tempi di mio figlio o mio nipote, in modo da sentirmi tranquillo durante le sue uscite e supportare la sua passione.
+* **US16:** Come **genitore**, voglio poter prenotare per conto di mio figlio una revisione dal meccanico o l'acquisto di attrezzatura in negozio, in modo da gestire facilmente le sue necessità sportive.
+
+### 4. Meccanici e Rivenditori (Negozi)
+* **US17:** Come **meccanico**, voglio creare e gestire la scheda della mia officina sulla mappa indicando orari e servizi offerti, in modo da farmi trovare facilmente dai ciclisti della zona.
+* **US18:** Come **meccanico**, voglio visualizzare e confermare le prenotazioni ricevute per riparazioni e lavaggi bici, in modo da organizzare al meglio il lavoro in officina.
+* **US19:** Come **rivenditore**, voglio pubblicare e aggiornare il catalogo dei prodotti del mio negozio con prezzi e disponibilità, in modo da aumentare le vendite locali e online.
+
+### 5. Preparatori Atletici, Atleti Esperti e Palestre
+* **US20:** Come **preparatore atletico**, voglio creare e assegnare tabelle di allenamento personalizzate ai miei atleti, in modo da monitorare i loro carichi di lavoro e i progressi.
+* **US21:** Come **preparatore o atleta esperto**, voglio mettere in vendita nel marketplace i miei piani di allenamento completi di giri consigliati e tempi di riferimento sui segmenti, in modo da valorizzare la mia esperienza.
+* **US22:** Come **gestore di una palestra**, voglio promuovere i corsi di ciclismo indoor e registrare le sessioni virtuali degli iscritti, in modo da attrarre nuovi sportivi.
+
+### 6. Squadre (Presidenti, DS, Allenatori) e Sponsor
+* **US23:** Come **presidente o Direttore Sportivo (DS)**, voglio gestire la rosa degli atleti, condividere i percorsi di squadra e pubblicare il calendario gare, in modo da coordinare tutto il team in un unico spazio.
+* **US24:** Come **presidente o DS**, voglio pubblicare un annuncio nella bacheca ricerca sponsor illustrando i progetti e i risultati della squadra, in modo da trovare aziende interessate a finanziarci.
+* **US25:** Come **azienda o negozio**, voglio consultare gli annunci delle squadre e inviare proposte di sponsorizzazione, in modo da promuovere il mio marchio nel mondo del ciclismo.
+
+### 7. Amministratore (Admin)
+* **US26:** Come **amministratore**, voglio moderare profili, annunci, officine e recensioni segnalate, in modo da garantire affidabilità e sicurezza su tutta la piattaforma.
+* **US27:** Come **amministratore**, voglio gestire le categorie di servizi e i segmenti ufficiali sulla mappa, in modo da mantenere i dati ordinati e aggiornati.
+
