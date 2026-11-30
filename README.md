@@ -233,3 +233,46 @@ Di seguito sono riportate le principali User Stories del sistema **Il ciclismo**
 * **US26:** Come **amministratore**, voglio moderare profili, annunci, officine e recensioni segnalate, in modo da garantire affidabilità e sicurezza su tutta la piattaforma.
 * **US27:** Come **amministratore**, voglio gestire le categorie di servizi e i segmenti ufficiali sulla mappa, in modo da mantenere i dati ordinati e aggiornati.
 
+---
+
+## Analisi SWOT
+
+### 1. Analisi SWOT del progetto: *Il ciclismo*
+
+| **Punti di Forza (Strengths)** | **Punti di Debolezza (Weaknesses)** |
+| :--- | :--- |
+| • **Piattaforma "All-in-One":** riunisce in un unico sito giri, segmenti, allenamenti, officine, negozi e gestione squadre.<br>• **Connessione tra digitale e territorio:** integra le funzioni sportive con servizi fisici reali (prenotazione meccanico e lavaggio bici).<br>• **Target inclusivo e trasversale:** pensato non solo per agonisti, ma anche per amatori, famiglie (genitori/nonni) e lavoratori del settore.<br>• **Marketplace integrato:** permette a preparatori e atleti esperti di vendere piani di allenamento con tracce e segmenti.<br>• **Indipendenza hardware:** funziona con qualsiasi dispositivo senza vincolare l'utente a una singola marca. | • **Base utenti iniziale ridotta:** essendo un nuovo progetto scolastico/emergente, parte senza una community già consolidata.<br>• **Dipendenza dall'adesione dei negozianti:** l'utilità della mappa servizi richiede che meccanici e rivenditori si iscrivano e aggiornino le disponibilità.<br>• **Complessità di gestione:** coordinare molte funzioni diverse richiede un'interfaccia molto curata per non risultare dispersiva.<br>• **Assenza iniziale di app nativa mobile:** sviluppato inizialmente come web app (HTML/CSS/JS) anziché app iOS/Android dedicata. |
+
+| **Opportunità (Opportunities)** | **Minacce (Threats)** |
+| :--- | :--- |
+| • **Crescita del cicloturismo e della mobilità sostenibile:** sempre più persone usano la bici e cercano servizi rapidi sul territorio.<br>• **Collaborazioni con squadre giovanili e negozi locali:** possibilità di creare reti territoriali fidelizzate.<br>• **Domanda di allenamenti strutturati:** crescente interesse degli amatori verso tabelle personalizzate e allenamento indoor.<br>• **Spazio per gli sponsor locali:** le piccole e medie aziende cercano canali mirati per finanziare team ciclistici. | • **Concorrenza di colossi affermati:** piattaforme come Strava e Garmin hanno milioni di utenti abituali difficili da spostare.<br>• **Abitudine all'uso di app separate:** molti ciclisti sono già abituati ai propri strumenti storici.<br>• **Problemi di privacy e sicurezza dati:** la condivisione della posizione GPS richiede attenta gestione dei consensi. |
+
+---
+
+### 2. Analisi SWOT dei principali Competitor
+
+#### Strava
+* **Punti di Forza (Strengths):**
+  * Community globale enorme e altissimo coinvolgimento social (sfide, club, *Kudos*).
+  * Sistema di segmenti e classifiche estremamente preciso e riconosciuto come standard nel ciclismo.
+  * Compatibilità con quasi tutti i ciclocomputer e gli smartwatch sul mercato.
+* **Punti di Debolezza (Weaknesses):**
+  * **Totale assenza di servizi pratici sul territorio:** non permette di cercare o prenotare meccanici, lavaggi bici o negozi.
+  * **Mancanza di funzioni B2B/squadre:** non offre strumenti per la ricerca di sponsor o la compravendita di tabelle di allenamento.
+  * Molte funzioni avanzate di analisi e pianificazione percorsi sono bloccate dietro un abbonamento a pagamento costoso.
+
+#### Garmin Connect
+* **Punti di Forza (Strengths):**
+  * Analisi estremamente approfondita dei dati fisiologici, metriche di prestazione, recupero e salute.
+  * Sincronizzazione automatica e immediata con l'ecosistema hardware Garmin.
+* **Punti di Debolezza (Weaknesses):**
+  * **Ecosistema chiuso:** utilizzabile pienamente solo da chi possiede un dispositivo Garmin (esclude chi usa altri marchi o solo lo smartphone).
+  * **Componente social e locale limitata:** non integra marketplace di allenamenti, prenotazione officine o ricerca sponsor.
+
+#### Komoot
+* **Punti di Forza (Strengths):**
+  * Algoritmo di pianificazione itinerari eccellente, suddiviso per tipologia di bici (strada, gravel, MTB).
+  * Navigazione vocale passo-passo molto affidabile e mappe offline dettagliate.
+* **Punti di Debolezza (Weaknesses):**
+  * **Focalizzato solo sui percorsi:** non gestisce schede di allenamento, gare, squadre o rulli virtuali.
+  * **Nessuna interazione diretta con i professionisti:** non permette di prenotare assistenza meccanica o acquistare servizi lungo il tragitto.
